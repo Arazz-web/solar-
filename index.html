@@ -6,12 +6,13 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
 <title>SOLAR SPACE INDIA | Solar Energy Solutions</title>
-<meta name="description" content="SOLAR SPACE INDIA - Residential, Commercial and Industrial Solar Energy Solutions. Powering a Brighter Future.">
+<meta name="description" content="SOLAR SPACE INDIA offers residential, commercial and industrial solar energy solutions. Powering a Brighter Future.">
+<meta name="keywords" content="Solar Space India, Solar Panels, Solar Energy, Rooftop Solar, Commercial Solar, Industrial Solar">
 
 <style>
 *{margin:0;padding:0;box-sizing:border-box}
 html{scroll-behavior:smooth}
-body{font-family:Arial,sans-serif;color:#10233f}
+body{font-family:Arial,sans-serif;color:#10233f;background:#fff}
 
 header{
  background:#071d3b;color:white;padding:18px 6%;
@@ -23,10 +24,8 @@ nav{display:flex;gap:20px;flex-wrap:wrap}
 nav a{color:white;text-decoration:none;font-weight:bold;font-size:14px}
 nav a:hover{color:#ffc844}
 
-.hero{
- height:570px;position:relative;overflow:hidden;
- background:#071d3b
-}
+/* SOLAR IMAGE BANNER */
+.hero{height:570px;position:relative;overflow:hidden;background:#071d3b}
 .slide{
  position:absolute;inset:0;opacity:0;
  transition:opacity 1.2s ease-in-out
@@ -38,7 +37,7 @@ nav a:hover{color:#ffc844}
 }
 @keyframes zoom{
  from{transform:scale(1)}
- to{transform:scale(1.13)}
+ to{transform:scale(1.12)}
 }
 .overlay{
  position:absolute;inset:0;
@@ -54,6 +53,7 @@ nav a:hover{color:#ffc844}
 }
 .hero-content h1 span{color:#ffc844}
 .hero-content p{font-size:18px;line-height:1.7;margin-bottom:28px}
+
 .btn{
  display:inline-block;background:#ffc844;color:#071d3b;
  padding:15px 27px;text-decoration:none;font-weight:bold;
@@ -95,6 +95,7 @@ h2{font-size:32px;color:#092b55;margin-bottom:15px}
 
 .contact{background:#f3f7fc}
 .contact p{margin:15px 0 25px;color:#52647b}
+.phone{font-size:23px;font-weight:bold;color:#092b55;margin:15px 0}
 
 footer{
  background:#06172e;color:white;text-align:center;
@@ -127,12 +128,12 @@ footer span{color:#ffc844}
  </nav>
 </header>
 
-<!-- FIVE SOLAR PHOTO AUTO SLIDER -->
+<!-- FIVE SOLAR PHOTOS AUTO SLIDER -->
 <section class="hero" id="home">
 
  <div class="slide active">
   <img src="https://www.fronius.com/-/media/international/se/press/se-wpic-reference-batangas-01-169.webp"
-  alt="Large rooftop solar panel installation">
+  alt="Solar rooftop panel installation">
  </div>
 
  <div class="slide">
@@ -147,12 +148,12 @@ footer span{color:#ffc844}
 
  <div class="slide">
   <img src="https://sistinesolar.com/wp-content/uploads/2023/08/solar-tax-Incentives-for-Businesses4.jpg"
-  alt="Solar photovoltaic rooftop array">
+  alt="Solar photovoltaic installation">
  </div>
 
  <div class="slide">
   <img src="https://news.stanford.edu/__data/assets/image/0031/149692/49344468436_A6d1cdf7c0_k.png"
-  alt="Urban rooftop solar installation">
+  alt="Solar energy panels">
  </div>
 
  <div class="overlay"></div>
@@ -164,7 +165,7 @@ footer span{color:#ffc844}
    Lasting Impact. Discover smarter solar energy solutions
    for your home, business and industry.
   </p>
-  <a href="#contact" class="btn">Get a Solar Consultation</a>
+  <a href="tel:6386017843" class="btn">Get a Solar Consultation</a>
  </div>
 
  <div class="dots">
@@ -174,7 +175,6 @@ footer span{color:#ffc844}
   <span class="dot" onclick="showSlide(3)"></span>
   <span class="dot" onclick="showSlide(4)"></span>
  </div>
-
 </section>
 
 <section id="services">
@@ -220,7 +220,8 @@ footer span{color:#ffc844}
 <section class="contact" id="contact">
  <h2>Let's Build a Brighter Future</h2>
  <p>Connect with SOLAR SPACE INDIA for your solar energy requirements.</p>
- <a class="btn" href="mailto:info@solarspace.site">Contact Us</a>
+ <div class="phone">6386017843</div>
+ <a href="tel:6386017843" class="btn">☎ Call Now</a>
 </section>
 
 <footer>
