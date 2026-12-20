@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -20,6 +19,7 @@
 <div class="navwrap">
 <a class="logo" href="index.html">SOLAR <span>SPACE</span></a>
 <button class="menu" onclick="document.querySelector('nav').classList.toggle('open')" aria-label="Open menu">☰</button>
+
 <nav>
 <a href="index.html">Home</a>
 <a href="solar-product.html">Solar Product</a>
@@ -67,14 +67,19 @@ There is no single price for every installation. A suitable quote should be base
 </div>
 
 <div class="card" style="margin-top:22px">
+
 <h3>Get a customised solar quotation</h3>
-<p>Share your location, average electricity bill and preferred system type through our contact page. Our team can help you understand the options.</p>
+
+<p>
+Share your location, average electricity bill and preferred system type through our contact page. Our team can help you understand the options.
+</p>
 
 <a class="btn" href="#consultant">Get Consultant</a>
 
 <p class="small">
 Prices and savings vary by location, tariff, system design and applicable policies. Confirm all costs and subsidy eligibility before purchase.
 </p>
+
 </div>
 
 </section>
@@ -84,26 +89,69 @@ Prices and savings vary by location, tariff, system design and applicable polici
 <div class="card">
 
 <h2>Get Solar Consultant</h2>
+
 <p>Fill in your details. Our team will contact you about your solar requirements.</p>
 
-<form action="https://formsubmit.cloud/f/1892b634-e294-4c8c-88e2-27caebffdaf1/" method="POST">
+<form
+action="https://formsubmit.cloud/f/1892b634-e294-4c8c-88e2-27caebffdaf1/"
+method="POST"
+>
 
-<input type="hidden" name="_subject" value="New Solar Consultant Enquiry - SOLAR SPACE">
+<!-- Spam Protection -->
+<input
+type="text"
+name="_gotcha"
+style="display:none"
+tabindex="-1"
+autocomplete="off"
+>
 
+<!-- Customer Name -->
 <label for="name">Your Name</label>
-<input type="text" id="name" name="name" placeholder="Enter your name" required>
+<input
+type="text"
+id="name"
+name="name"
+placeholder="Enter your name"
+required
+>
 
+<!-- Mobile Number -->
 <label for="phone">Mobile Number</label>
-<input type="tel" id="phone" name="phone" placeholder="Enter mobile number" required>
+<input
+type="tel"
+id="phone"
+name="phone"
+placeholder="Enter mobile number"
+required
+>
 
+<!-- City -->
 <label for="city">City / Location</label>
-<input type="text" id="city" name="city" placeholder="Enter your city" required>
+<input
+type="text"
+id="city"
+name="city"
+placeholder="Enter your city"
+required
+>
 
+<!-- Electricity Bill -->
 <label for="bill">Monthly Electricity Bill</label>
-<input type="text" id="bill" name="monthly_electricity_bill" placeholder="Example: ₹2000">
+<input
+type="text"
+id="bill"
+name="monthly_electricity_bill"
+placeholder="Example: ₹2000"
+>
 
+<!-- Solar Requirement -->
 <label for="system">Solar System Requirement</label>
-<select id="system" name="solar_requirement" required>
+<select
+id="system"
+name="solar_requirement"
+required
+>
 <option value="">Select system</option>
 <option value="1 KW">1 KW</option>
 <option value="2 KW">2 KW</option>
@@ -113,10 +161,17 @@ Prices and savings vary by location, tariff, system design and applicable polici
 <option value="Not Sure">Not Sure</option>
 </select>
 
+<!-- Message -->
 <label for="message">Message</label>
-<textarea id="message" name="message" placeholder="Tell us about your solar requirement"></textarea>
+<textarea
+id="message"
+name="message"
+placeholder="Tell us about your solar requirement"
+></textarea>
 
-<button class="btn" type="submit">Submit Enquiry</button>
+<button class="btn" type="submit">
+Submit Enquiry
+</button>
 
 </form>
 
@@ -125,6 +180,7 @@ Prices and savings vary by location, tariff, system design and applicable polici
 </section>
 
 <footer>
+
 <div class="foot">
 
 <div>
@@ -135,11 +191,18 @@ Prices and savings vary by location, tariff, system design and applicable polici
 
 <div>
 <strong>Quick Links</strong>
-<p><a href="solar-product.html">Solar Product</a> · <a href="solar-price.html">Solar Price</a></p>
-<p><a href="solar-solution.html">Solar Solution</a> · <a href="solar-contact.html">Contact</a></p>
+<p>
+<a href="solar-product.html">Solar Product</a> ·
+<a href="solar-price.html">Solar Price</a>
+</p>
+<p>
+<a href="solar-solution.html">Solar Solution</a> ·
+<a href="solar-contact.html">Contact</a>
+</p>
 </div>
 
 </div>
+
 </footer>
 
 </body>
