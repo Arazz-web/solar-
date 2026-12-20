@@ -5,121 +5,207 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<title>Contact SOLAR SPACE INDIA | Solar Consultation</title>
-<meta name="description" content="Contact SOLAR SPACE INDIA for residential, commercial and industrial solar solutions. Get a free solar consultation.">
+<title>Solar Space India | Solar Energy Solutions</title>
+
+<meta name="description" content="Solar Space India - Powering a Brighter Future with intelligent solar energy solutions. Explore clean, smart and sustainable solar power.">
+
+<meta name="keywords" content="Solar Space India, Solar Energy, Solar Panel, Solar Power, Solar Solutions India">
 
 <style>
-*{margin:0;padding:0;box-sizing:border-box}
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
 body{
- font-family:Arial,sans-serif;
- background:#eef3fa;
- color:#10233f;
+    font-family:Arial, sans-serif;
+    background:#071426;
+    color:white;
 }
+
 header{
- background:#061a35;
- padding:18px 7%;
- display:flex;
- justify-content:space-between;
- align-items:center;
- flex-wrap:wrap;
- gap:15px;
+    width:100%;
+    padding:20px 7%;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    background:#06101f;
+    position:relative;
+    z-index:10;
 }
-.logo{color:#ffc844;font-size:24px;font-weight:900}
-nav{display:flex;gap:20px;flex-wrap:wrap}
-nav a{color:white;text-decoration:none;font-size:14px;font-weight:bold}
-nav a:hover{color:#ffc844}
+
+.logo{
+    font-size:25px;
+    font-weight:900;
+    letter-spacing:1px;
+    color:#ffc928;
+}
+
+.logo span{
+    color:white;
+}
 
 .hero{
- background:linear-gradient(120deg,#061a35,#12609b);
- padding:65px 20px;
- text-align:center;color:white
+    position:relative;
+    height:650px;
+    overflow:hidden;
+    display:flex;
+    align-items:center;
+    padding:0 8%;
 }
-.hero h1{font-size:clamp(30px,5vw,45px);margin-bottom:14px}
-.hero h1 span{color:#ffc844}
-.hero p{color:#dceaff;line-height:1.7}
 
-.main{padding:55px 18px}
-.contact-wrapper{
- max-width:1050px;margin:auto;
- display:grid;grid-template-columns:.8fr 1.5fr;
- background:white;border-radius:18px;overflow:hidden;
- box-shadow:0 18px 50px #051e411f
+.slides{
+    position:absolute;
+    inset:0;
+    z-index:0;
 }
-.contact-info{
- background:linear-gradient(145deg,#071d3b,#125b91);
- color:white;padding:40px 30px
-}
-.contact-info h2{color:#ffc844;font-size:27px;margin-bottom:18px}
-.contact-info p{line-height:1.8;color:#e0edff;margin-bottom:25px}
-.info-item{padding:17px 0;border-bottom:1px solid #ffffff30;line-height:1.7}
-.info-item strong{color:#ffc844;display:block;margin-bottom:5px}
-.phone-number{font-size:22px;font-weight:bold}
-.phone-number a{color:white;text-decoration:none}
 
-.call-btn{
- display:block;text-align:center;margin-top:30px;
- background:#ffc844;color:#071d3b;padding:16px;
- border-radius:8px;text-decoration:none;font-weight:900;
- transition:.3s
+.slide{
+    position:absolute;
+    width:100%;
+    height:100%;
+    object-fit:cover;
+    opacity:0;
+    transform:scale(1.08);
+    transition:opacity 1.2s ease, transform 5s ease;
 }
-.call-btn:hover{background:white;transform:translateY(-4px)}
 
-.form-area{padding:40px}
-.form-area h2{color:#092b55;font-size:28px;margin-bottom:10px}
-.intro{color:#718096;margin-bottom:28px;line-height:1.6}
-.form-row{display:grid;grid-template-columns:1fr 1fr;gap:18px}
-.field{margin-bottom:19px}
-.field label{
- display:block;margin-bottom:9px;font-size:14px;
- font-weight:bold;color:#183858
+.slide.active{
+    opacity:1;
+    transform:scale(1);
 }
-.field input,.field select,.field textarea{
- width:100%;padding:15px;border:1px solid #dce5f0;
- border-radius:8px;font-size:15px;
- background:#f8faff;outline:none;font-family:Arial
-}
-.field input:focus,.field select:focus,.field textarea:focus{
- border-color:#e5ae26;box-shadow:0 0 0 3px #ffc84430;
- background:white
-}
-.field textarea{min-height:125px;resize:vertical}
 
-.submit-btn{
- width:100%;padding:17px;border:0;border-radius:8px;
- background:linear-gradient(120deg,#25d366,#128c7e);
- color:white;font-size:16px;font-weight:900;
- cursor:pointer;transition:.3s
+.hero::after{
+    content:"";
+    position:absolute;
+    inset:0;
+    background:linear-gradient(90deg,
+        rgba(3,12,25,.92),
+        rgba(3,12,25,.55),
+        rgba(3,12,25,.15));
+    z-index:1;
 }
-.submit-btn:hover{transform:translateY(-3px);box-shadow:0 10px 25px #128c7e40}
-.note{margin-top:15px;color:#7b8798;font-size:12px;text-align:center;line-height:1.6}
 
-.success-message{
- display:none;margin-top:20px;padding:18px;
- background:#e8f8ee;color:#126b37;
- border-radius:9px;line-height:1.7;text-align:center
+.hero-content{
+    position:relative;
+    z-index:2;
+    max-width:700px;
 }
-.home-btn{
- display:inline-block;margin-top:12px;
- padding:12px 20px;border-radius:7px;
- background:#092b55;color:white;
- text-decoration:none;font-weight:bold
+
+.tag{
+    color:#ffc928;
+    font-weight:bold;
+    letter-spacing:3px;
+    margin-bottom:20px;
+}
+
+h1{
+    font-size:clamp(38px,6vw,72px);
+    line-height:1.12;
+    margin-bottom:25px;
+}
+
+h1 span{
+    color:#ffc928;
+}
+
+.hero-content p{
+    font-size:18px;
+    line-height:1.8;
+    color:#e2e9f2;
+    margin-bottom:32px;
+}
+
+.btn{
+    display:inline-block;
+    padding:16px 30px;
+    background:#ffc928;
+    color:#071426;
+    text-decoration:none;
+    border-radius:7px;
+    font-weight:bold;
+    transition:.3s;
+}
+
+.btn:hover{
+    background:white;
+    transform:translateY(-3px);
+}
+
+.dots{
+    position:absolute;
+    bottom:28px;
+    left:50%;
+    transform:translateX(-50%);
+    z-index:3;
+    display:flex;
+    gap:12px;
+}
+
+.dot{
+    width:11px;
+    height:11px;
+    border-radius:50%;
+    background:#ffffff80;
+    cursor:pointer;
+}
+
+.dot.active{
+    background:#ffc928;
+    width:28px;
+    border-radius:10px;
+}
+
+.bottom{
+    text-align:center;
+    padding:55px 20px;
+    background:#0b1d34;
+}
+
+.bottom h2{
+    font-size:30px;
+    margin-bottom:15px;
+}
+
+.bottom h2 span{
+    color:#ffc928;
+}
+
+.bottom p{
+    color:#cbd5e1;
+    line-height:1.8;
 }
 
 footer{
- background:#041329;color:white;text-align:center;
- padding:25px 15px;line-height:1.9
+    text-align:center;
+    padding:20px;
+    background:#040c18;
+    color:#aab6c7;
+    font-size:13px;
 }
-footer span{color:#ffc844}
 
-@media(max-width:750px){
- header{justify-content:center;text-align:center}
- nav{justify-content:center;gap:14px}
- nav a{font-size:12px}
- .hero{padding:48px 18px}
- .contact-wrapper{grid-template-columns:1fr}
- .contact-info{padding:30px 24px}
- .form-area{padding:28px 20px}
- .form-row{grid-template-columns:1fr;gap:0}
+@media(max-width:600px){
+    header{
+        padding:17px 5%;
+    }
+
+    .logo{
+        font-size:20px;
+    }
+
+    .hero{
+        height:590px;
+        padding:0 7%;
+    }
+
+    .hero-content p{
+        font-size:16px;
+    }
+
+    .bottom h2{
+        font-size:25px;
+    }
 }
 </style>
 </head>
@@ -127,178 +213,106 @@ footer span{color:#ffc844}
 <body>
 
 <header>
- <div class="logo">☀ SOLAR SPACE INDIA</div>
- <nav>
-  <a href="https://www.solarspace.site/">HOME</a>
-  <a href="https://www.solarspace.site/#services">SERVICES</a>
-  <a href="https://www.solarspace.site/#about">ABOUT</a>
-  <a href="https://www.solarspace.site/solar-contact.html">CONTACT</a>
- </nav>
+    <div class="logo">SOLAR <span>SPACE INDIA</span></div>
 </header>
 
-<div class="hero">
- <h1>Contact <span>Our Team</span></h1>
- <p>Let's Discuss Your Solar Energy Requirements</p>
-</div>
+<section class="hero">
 
-<main class="main">
-<div class="contact-wrapper">
+    <div class="slides">
+        <img class="slide active"
+        src="https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=2000&q=85"
+        alt="Solar panels under sunlight">
 
- <div class="contact-info">
-  <h2>Let's Connect!</h2>
-  <p>
-   Looking for the right solar solution?
-   Get in touch with SOLAR SPACE INDIA.
-   Our team is ready to help you.
-  </p>
+        <img class="slide"
+        src="https://images.unsplash.com/photo-1497440001374-f26997328c1b?auto=format&fit=crop&w=2000&q=85"
+        alt="Solar energy panels">
 
-  <div class="info-item">
-   <strong>📞 Call Us</strong>
-   <div class="phone-number">
-    <a href="tel:+916386017843">+91 63860 17843</a>
-   </div>
-  </div>
+        <img class="slide"
+        src="https://images.unsplash.com/photo-1508514177221-188b1cf16e9d?auto=format&fit=crop&w=2000&q=85"
+        alt="Solar power plant">
 
-  <div class="info-item">
-   <strong>☀ Our Services</strong>
-   Residential Solar<br>
-   Commercial Solar<br>
-   Industrial Solar
-  </div>
+        <img class="slide"
+        src="https://images.unsplash.com/photo-1473341304170-971dccb5ac1e?auto=format&fit=crop&w=2000&q=85"
+        alt="Renewable energy infrastructure">
 
-  <div class="info-item">
-   <strong>⚡ Our Mission</strong>
-   Clean Energy | Smart Solutions | Sustainable Future
-  </div>
-
-  <a href="tel:+916386017843" class="call-btn">☎ CALL NOW</a>
- </div>
-
- <div class="form-area">
-  <h2>Get a Free Consultation</h2>
-  <p class="intro">
-   Fill out the form below. Your enquiry details will
-   open directly in our WhatsApp chat.
-  </p>
-
-  <form id="solarForm">
-
-   <div class="form-row">
-    <div class="field">
-     <label>Your Name *</label>
-     <input type="text" id="customerName"
-      placeholder="Enter your full name" required>
+        <img class="slide"
+        src="https://images.unsplash.com/photo-1466611653911-95081537e5b7?auto=format&fit=crop&w=2000&q=85"
+        alt="Clean renewable energy">
     </div>
 
-    <div class="field">
-     <label>Mobile Number *</label>
-     <input type="tel" id="customerPhone"
-      placeholder="Enter mobile number"
-      pattern="[0-9+ -]{10,16}" required>
+    <div class="hero-content">
+        <div class="tag">CLEAN ENERGY | SMART FUTURE</div>
+
+        <h1>
+            Powering A<br>
+            <span>Brighter Future</span>
+        </h1>
+
+        <p>
+            Intelligent Solar Solutions. Sustainable Energy.
+            Lasting Impact. Discover a smarter way to power
+            your world with Solar Space India.
+        </p>
+
+        <a class="btn" href="https://wa.me/916386017843?text=Hello%20Solar%20Space%20India%2C%20I%20want%20to%20know%20about%20solar%20solutions.">
+            EXPLORE SOLAR
+        </a>
     </div>
-   </div>
 
-   <div class="field">
-    <label>Email Address *</label>
-    <input type="email" id="customerEmail"
-     placeholder="Enter your email address" required>
-   </div>
+    <div class="dots">
+        <span class="dot active"></span>
+        <span class="dot"></span>
+        <span class="dot"></span>
+        <span class="dot"></span>
+        <span class="dot"></span>
+    </div>
 
-   <div class="field">
-    <label>Solar Requirement *</label>
-    <select id="solarRequirement" required>
-     <option value="">Select Solar Requirement</option>
-     <option>Residential Solar</option>
-     <option>Commercial Solar</option>
-     <option>Industrial Solar</option>
-     <option>Solar Panel</option>
-     <option>Solar Inverter</option>
-     <option>Other Requirement</option>
-    </select>
-   </div>
+</section>
 
-   <div class="field">
-    <label>Your Message</label>
-    <textarea id="customerMessage"
-     placeholder="Tell us about your solar requirement"></textarea>
-   </div>
-
-   <button type="submit" class="submit-btn">
-    WHATSAPP SUBMIT ENQUIRY →
-   </button>
-
-   <p class="note">
-    WhatsApp will open with your enquiry details.
-    Please press SEND to deliver your message.
-   </p>
-
-  </form>
-
-  <div class="success-message" id="successMessage">
-   <strong>WhatsApp Enquiry Prepared!</strong><br>
-   Please send the message in WhatsApp.
-   <br>
-   <a class="home-btn" href="https://www.solarspace.site/">
-    BACK TO HOME PAGE
-   </a>
-  </div>
-
- </div>
-</div>
-</main>
+<section class="bottom">
+    <h2>Welcome to <span>Solar Space India</span></h2>
+    <p>
+        Clean Energy. Smart Solutions. Sustainable Future.<br>
+        Powering a brighter tomorrow with solar energy.
+    </p>
+</section>
 
 <footer>
- <strong><span>SOLAR SPACE INDIA</span></strong><br>
- Clean Energy | Smart Solutions | Sustainable Future<br>
- Call: +91 63860 17843<br>
- © 2026 SOLAR SPACE INDIA. All Rights Reserved.
+    © 2026 Solar Space India. All Rights Reserved.
 </footer>
 
 <script>
-document.getElementById("solarForm").addEventListener("submit",function(e){
- e.preventDefault();
+const slides = document.querySelectorAll(".slide");
+const dots = document.querySelectorAll(".dot");
 
- const name=document.getElementById("customerName").value.trim();
- const phone=document.getElementById("customerPhone").value.trim();
- const email=document.getElementById("customerEmail").value.trim();
- const requirement=document.getElementById("solarRequirement").value;
- const message=document.getElementById("customerMessage").value.trim();
+let current = 0;
+let timer;
 
- const whatsappMessage =
-`☀ NEW SOLAR ENQUIRY
-SOLAR SPACE INDIA
+function showSlide(index){
+    slides.forEach((slide,i)=>{
+        slide.classList.toggle("active",i===index);
+        dots[i].classList.toggle("active",i===index);
+    });
+    current = index;
+}
 
-👤 Customer Name: ${name}
-📞 Mobile Number: ${phone}
-📧 Email: ${email}
-☀ Solar Requirement: ${requirement}
+function nextSlide(){
+    showSlide((current+1)%slides.length);
+}
 
-📝 Customer Message:
-${message || "No additional message"}
+function startSlider(){
+    clearInterval(timer);
+    timer = setInterval(nextSlide,4000);
+}
 
-Website: https://www.solarspace.site/`;
-
- const whatsappURL =
- "https://wa.me/916386017843?text="+encodeURIComponent(whatsappMessage);
-
- // Open WhatsApp in a new tab
- const whatsappWindow=window.open(whatsappURL,"_blank");
-
- // If browser blocks the new tab, show a manual WhatsApp link
- const success=document.getElementById("successMessage");
- success.style.display="block";
-
- if(!whatsappWindow){
-   const link=document.createElement("a");
-   link.href=whatsappURL;
-   link.target="_blank";
-   link.className="home-btn";
-   link.textContent="OPEN WHATSAPP";
-   success.appendChild(link);
- }
-
- success.scrollIntoView({behavior:"smooth",block:"center"});
+dots.forEach((dot,index)=>{
+    dot.addEventListener("click",()=>{
+        showSlide(index);
+        startSlider();
+    });
 });
+
+startSlider();
 </script>
 
 </body>
