@@ -4,139 +4,229 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>SOLAR SPACE INDIA | Powering a Brighter Future</title>
-<meta name="description" content="SOLAR SPACE INDIA provides intelligent solar solutions for residential, commercial and industrial energy needs.">
+
+<title>SOLAR SPACE INDIA | Solar Energy Solutions</title>
+<meta name="description" content="SOLAR SPACE INDIA - Residential, Commercial and Industrial Solar Energy Solutions. Powering a Brighter Future.">
+
 <style>
 *{margin:0;padding:0;box-sizing:border-box}
 html{scroll-behavior:smooth}
-body{font-family:Arial,sans-serif;color:#10233f;background:#fff}
-header{background:#071d3b;color:#fff;padding:18px 6%;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:15px}
-.logo{font-size:25px;font-weight:900;color:#f8c644}
+body{font-family:Arial,sans-serif;color:#10233f}
+
+header{
+ background:#071d3b;color:white;padding:18px 6%;
+ display:flex;justify-content:space-between;align-items:center;
+ flex-wrap:wrap;gap:15px
+}
+.logo{font-size:24px;font-weight:900;color:#ffc844}
 nav{display:flex;gap:20px;flex-wrap:wrap}
-nav a{color:white;text-decoration:none;font-size:14px;font-weight:bold}
-nav a:hover{color:#f8c644}
-.hero{height:570px;position:relative;overflow:hidden;background:#071d3b;perspective:1000px}
-.slide{position:absolute;inset:0;opacity:0;transition:opacity 1s}
+nav a{color:white;text-decoration:none;font-weight:bold;font-size:14px}
+nav a:hover{color:#ffc844}
+
+.hero{
+ height:570px;position:relative;overflow:hidden;
+ background:#071d3b
+}
+.slide{
+ position:absolute;inset:0;opacity:0;
+ transition:opacity 1.2s ease-in-out
+}
 .slide.active{opacity:1}
-.slide img{width:100%;height:100%;object-fit:cover;animation:zoom 7s infinite alternate}
-@keyframes zoom{from{transform:scale(1)}to{transform:scale(1.12)}}
-.overlay{position:absolute;inset:0;background:linear-gradient(90deg,rgba(3,17,40,.9),rgba(3,17,40,.3))}
-.hero-content{position:absolute;z-index:2;top:50%;left:8%;right:8%;transform:translateY(-50%);color:white;max-width:700px}
-.hero-content h1{font-size:clamp(36px,5vw,65px);line-height:1.12;margin-bottom:20px}
-.hero-content h1 span{color:#f8c644}
+.slide img{
+ width:100%;height:100%;object-fit:cover;
+ animation:zoom 7s ease-in-out infinite alternate
+}
+@keyframes zoom{
+ from{transform:scale(1)}
+ to{transform:scale(1.13)}
+}
+.overlay{
+ position:absolute;inset:0;
+ background:linear-gradient(90deg,rgba(0,15,38,.85),rgba(0,15,38,.2))
+}
+.hero-content{
+ position:absolute;z-index:2;top:50%;left:8%;
+ transform:translateY(-50%);max-width:680px;color:white
+}
+.hero-content h1{
+ font-size:clamp(36px,5vw,65px);
+ line-height:1.12;margin-bottom:20px
+}
+.hero-content h1 span{color:#ffc844}
 .hero-content p{font-size:18px;line-height:1.7;margin-bottom:28px}
-.btn{display:inline-block;background:#f8c644;color:#071d3b;padding:15px 27px;border-radius:5px;text-decoration:none;font-weight:bold;transition:.3s}
-.btn:hover{background:#fff;transform:translateY(-4px)}
-.dots{position:absolute;z-index:5;bottom:22px;left:50%;transform:translateX(-50%);display:flex;gap:10px}
-.dot{height:11px;width:11px;background:#ffffff90;border-radius:20px;cursor:pointer}
-.dot.active{width:28px;background:#f8c644}
+.btn{
+ display:inline-block;background:#ffc844;color:#071d3b;
+ padding:15px 27px;text-decoration:none;font-weight:bold;
+ border-radius:5px;transition:.3s
+}
+.btn:hover{background:white;transform:translateY(-4px)}
+
+.dots{
+ position:absolute;z-index:5;bottom:22px;left:50%;
+ transform:translateX(-50%);display:flex;gap:10px
+}
+.dot{
+ width:12px;height:12px;border-radius:20px;
+ background:#ffffff99;cursor:pointer
+}
+.dot.active{width:30px;background:#ffc844}
+
 section{padding:65px 7%;text-align:center}
 h2{font-size:32px;color:#092b55;margin-bottom:15px}
-.sub{color:#607086;line-height:1.7}
-.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:25px;margin-top:35px}
-.card{background:#fff;padding:30px 22px;border-radius:12px;box-shadow:0 10px 30px #0b2d5018;border-bottom:4px solid #f8c644;transition:.3s}
-.card:hover{transform:translateY(-10px) rotateX(3deg);box-shadow:0 18px 35px #0b2d5030}
-.symbol{font-size:42px;margin-bottom:15px}
+.subtitle{color:#64748b;line-height:1.7}
+
+.cards{
+ display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+ gap:25px;margin-top:35px
+}
+.card{
+ background:white;padding:30px 22px;border-radius:12px;
+ box-shadow:0 10px 30px #0b2d5018;
+ border-bottom:4px solid #ffc844;transition:.3s
+}
+.card:hover{transform:translateY(-9px);box-shadow:0 18px 35px #0b2d5030}
+.icon{font-size:42px;margin-bottom:15px}
 .card h3{color:#092b55;margin-bottom:12px}
-.card p{color:#607086;line-height:1.6}
+.card p{color:#64748b;line-height:1.6}
+
 .about{background:#09264a;color:white}
-.about h2{color:#f8c644}
-.about p{max-width:850px;margin:auto;color:#e0eaf6;line-height:1.9}
+.about h2{color:#ffc844}
+.about p{max-width:850px;margin:auto;line-height:1.9;color:#e0eaf6}
+
 .contact{background:#f3f7fc}
-.contact p{margin:12px 0 25px;color:#52647b}
-footer{background:#06172e;color:white;text-align:center;padding:28px 7%;line-height:1.9}
-footer span{color:#f8c644}
+.contact p{margin:15px 0 25px;color:#52647b}
+
+footer{
+ background:#06172e;color:white;text-align:center;
+ padding:28px 7%;line-height:1.9
+}
+footer span{color:#ffc844}
+
 @media(max-width:700px){
-header{justify-content:center;text-align:center}
-nav{justify-content:center;gap:13px}
-nav a{font-size:12px}
-.hero{height:490px}
-.hero-content{left:7%;right:7%}
-.hero-content p{font-size:15px}
-section{padding:45px 6%}
-h2{font-size:26px}
+ header{justify-content:center;text-align:center}
+ nav{justify-content:center;gap:13px}
+ nav a{font-size:12px}
+ .hero{height:490px}
+ .hero-content{left:7%;right:7%}
+ .hero-content p{font-size:15px}
+ section{padding:45px 6%}
+ h2{font-size:26px}
 }
 </style>
 </head>
+
 <body>
 
 <header>
-  <div class="logo">☀ SOLAR SPACE INDIA</div>
-  <nav>
-    <a href="#home">Home</a>
-    <a href="#services">Our Services</a>
-    <a href="#about">About Us</a>
-    <a href="#contact">Contact Us</a>
-  </nav>
+ <div class="logo">☀ SOLAR SPACE INDIA</div>
+ <nav>
+  <a href="#home">Home</a>
+  <a href="#services">Services</a>
+  <a href="#about">About Us</a>
+  <a href="#contact">Contact</a>
+ </nav>
 </header>
 
-<main>
+<!-- FIVE SOLAR PHOTO AUTO SLIDER -->
 <section class="hero" id="home">
-  <div class="slide active"><img src="images/solar1.jpg" alt="Solar rooftop installation"></div>
-  <div class="slide"><img src="images/solar2.jpg" alt="Commercial solar power plant"></div>
-  <div class="slide"><img src="images/solar3.jpg" alt="Industrial rooftop solar panels"></div>
-  <div class="slide"><img src="images/solar4.jpg" alt="Large solar energy project"></div>
-  <div class="slide"><img src="images/solar5.jpg" alt="Solar panels in sunlight"></div>
 
-  <div class="overlay"></div>
-  <div class="hero-content">
-    <h1>Powering a <span>Brighter Future</span></h1>
-    <p>Intelligent Solar Solutions. Sustainable Energy. Lasting Impact. Discover a smarter way to power your home and business.</p>
-    <a href="#contact" class="btn">Get a Solar Consultation</a>
-  </div>
+ <div class="slide active">
+  <img src="https://www.fronius.com/-/media/international/se/press/se-wpic-reference-batangas-01-169.webp"
+  alt="Large rooftop solar panel installation">
+ </div>
 
-  <div class="dots">
-    <span class="dot active" onclick="showSlide(0)"></span>
-    <span class="dot" onclick="showSlide(1)"></span>
-    <span class="dot" onclick="showSlide(2)"></span>
-    <span class="dot" onclick="showSlide(3)"></span>
-    <span class="dot" onclick="showSlide(4)"></span>
-  </div>
+ <div class="slide">
+  <img src="https://gospringsolarnow.com/storage/2020/09/commercial-solar-system-scaled.jpeg"
+  alt="Commercial rooftop solar panels">
+ </div>
+
+ <div class="slide">
+  <img src="https://cdn.prod.website-files.com/660586d165c5cad912b9adaf/67dd8f88fcd35a71482d581a_shutterstock_2319248153%20%282%29.jpg"
+  alt="Industrial solar power system">
+ </div>
+
+ <div class="slide">
+  <img src="https://sistinesolar.com/wp-content/uploads/2023/08/solar-tax-Incentives-for-Businesses4.jpg"
+  alt="Solar photovoltaic rooftop array">
+ </div>
+
+ <div class="slide">
+  <img src="https://news.stanford.edu/__data/assets/image/0031/149692/49344468436_A6d1cdf7c0_k.png"
+  alt="Urban rooftop solar installation">
+ </div>
+
+ <div class="overlay"></div>
+
+ <div class="hero-content">
+  <h1>Powering a <span>Brighter Future</span></h1>
+  <p>
+   Intelligent Solar Solutions. Sustainable Energy.
+   Lasting Impact. Discover smarter solar energy solutions
+   for your home, business and industry.
+  </p>
+  <a href="#contact" class="btn">Get a Solar Consultation</a>
+ </div>
+
+ <div class="dots">
+  <span class="dot active" onclick="showSlide(0)"></span>
+  <span class="dot" onclick="showSlide(1)"></span>
+  <span class="dot" onclick="showSlide(2)"></span>
+  <span class="dot" onclick="showSlide(3)"></span>
+  <span class="dot" onclick="showSlide(4)"></span>
+ </div>
+
 </section>
 
 <section id="services">
-  <h2>Our Solar Solutions</h2>
-  <p class="sub">Smart and sustainable energy solutions for every requirement.</p>
-  <div class="cards">
-    <div class="card">
-      <div class="symbol">☀️</div>
-      <h3>Residential Solar</h3>
-      <p>Modern rooftop solar solutions for homes and families.</p>
-    </div>
-    <div class="card">
-      <div class="symbol">🏢</div>
-      <h3>Commercial Solar</h3>
-      <p>Smart solar energy solutions for offices and businesses.</p>
-    </div>
-    <div class="card">
-      <div class="symbol">🏭</div>
-      <h3>Industrial Solar</h3>
-      <p>Scalable solar systems for industrial energy requirements.</p>
-    </div>
-    <div class="card">
-      <div class="symbol">🔋</div>
-      <h3>Solar Products</h3>
-      <p>Explore solar panels, inverters and energy products.</p>
-    </div>
+ <h2>Our Solar Solutions</h2>
+ <p class="subtitle">Clean Energy | Smart Solutions | Sustainable Future</p>
+
+ <div class="cards">
+  <div class="card">
+   <div class="icon">☀️</div>
+   <h3>Residential Solar</h3>
+   <p>Smart rooftop solar solutions for homes and families.</p>
   </div>
+
+  <div class="card">
+   <div class="icon">🏢</div>
+   <h3>Commercial Solar</h3>
+   <p>Reliable solar energy solutions for commercial buildings.</p>
+  </div>
+
+  <div class="card">
+   <div class="icon">🏭</div>
+   <h3>Industrial Solar</h3>
+   <p>Scalable solar power solutions for industrial facilities.</p>
+  </div>
+
+  <div class="card">
+   <div class="icon">🔋</div>
+   <h3>Solar Products</h3>
+   <p>Explore solar panels, inverters and energy products.</p>
+  </div>
+ </div>
 </section>
 
 <section class="about" id="about">
-  <h2>About SOLAR SPACE INDIA</h2>
-  <p>We are committed to a cleaner and brighter future through intelligent solar solutions. Our vision is to make sustainable energy accessible to homes, businesses and industries with a focus on quality, innovation and long-term value.</p>
+ <h2>About SOLAR SPACE INDIA</h2>
+ <p>
+  We are committed to a cleaner and brighter future through
+  intelligent solar solutions. Our vision is to support homes,
+  businesses and industries with sustainable energy solutions.
+ </p>
 </section>
 
 <section class="contact" id="contact">
-  <h2>Let's Build a Brighter Future</h2>
-  <p>Looking for the right solar solution? Connect with our team today.</p>
-  <a class="btn" href="mailto:info@solarspace.site">Contact Us</a>
+ <h2>Let's Build a Brighter Future</h2>
+ <p>Connect with SOLAR SPACE INDIA for your solar energy requirements.</p>
+ <a class="btn" href="mailto:info@solarspace.site">Contact Us</a>
 </section>
-</main>
 
 <footer>
-  <strong><span>SOLAR SPACE INDIA</span></strong><br>
-  Clean Energy | Smart Solutions | Sustainable Future<br>
-  © 2026 SOLAR SPACE INDIA. All Rights Reserved.
+ <strong><span>SOLAR SPACE INDIA</span></strong><br>
+ Clean Energy | Smart Solutions | Sustainable Future<br>
+ © 2026 SOLAR SPACE INDIA. All Rights Reserved.
 </footer>
 
 <script>
@@ -145,13 +235,16 @@ const slides=document.querySelectorAll(".slide");
 const dots=document.querySelectorAll(".dot");
 
 function showSlide(index){
-  slides[currentSlide].classList.remove("active");
-  dots[currentSlide].classList.remove("active");
-  currentSlide=index;
-  slides[currentSlide].classList.add("active");
-  dots[currentSlide].classList.add("active");
+ slides[currentSlide].classList.remove("active");
+ dots[currentSlide].classList.remove("active");
+ currentSlide=index;
+ slides[currentSlide].classList.add("active");
+ dots[currentSlide].classList.add("active");
 }
-setInterval(()=>showSlide((currentSlide+1)%slides.length),4000);
+
+setInterval(function(){
+ showSlide((currentSlide+1)%5);
+},4000);
 </script>
 
 </body>
